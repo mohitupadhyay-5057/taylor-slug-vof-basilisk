@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9d333ba9-5fd6-4efb-8283-e28a7833b21a
+
 \# Axisymmetric Taylor Slug Hydrodynamics in Basilisk (`v1.0-hydrodynamics`)
 
 
