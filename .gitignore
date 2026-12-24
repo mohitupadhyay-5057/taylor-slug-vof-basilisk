@@ -1,0 +1,21 @@
+# Compiled Basilisk binaries & build artifacts
+taylor_slug
+*.o
+*.s
+*.tst
+_*.c
+*.out
+qcc_*
+
+# Large transient binary frames & scratch outputs
+movie_run/
+frames/
+*.bin
+*.dump
+*.ppm
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
