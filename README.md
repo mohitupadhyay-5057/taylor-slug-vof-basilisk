@@ -1,3 +1,4 @@
+<img width="1840" height="768" alt="sweep_validation" src="https://github.com/user-attachments/assets/67d39e5a-0db9-401b-842d-daf0a2fe5ef9" />
 
 
 https://github.com/user-attachments/assets/9d333ba9-5fd6-4efb-8283-e28a7833b21a
